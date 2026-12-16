@@ -1,15 +1,15 @@
 {
-  "generated": "15/12/2026",
-  "lastUpdate": "15/12/2026",
-  "eurusd": 1.074,
+  "generated": "16/12/2026",
+  "lastUpdate": "16/12/2026",
+  "eurusd": 1.0747,
   "portfolio_summary": {
-    "total_value_eur": 7208.61,
+    "total_value_eur": 7106.91,
     "total_capital": 6500.0,
-    "total_pnl_eur": 708.61,
-    "total_pnl_pct": 10.9,
+    "total_pnl_eur": 606.91,
+    "total_pnl_pct": 9.34,
     "cash": 237.91,
-    "sp500_ytd": 1.84,
-    "ibex_ytd": 8.72
+    "sp500_ytd": 0.51,
+    "ibex_ytd": NaN
   },
   "holdings": [
     {
@@ -17,11 +17,11 @@
       "name": "Alphabet Inc.",
       "qty": 6,
       "entrada": 307.53,
-      "price": 266.59,
+      "price": 262.57,
       "cur": "USD",
       "color": "4da6ff",
       "yf": "GOOGL",
-      "pe": "17.3x",
+      "pe": "17.0x",
       "margin": "33.3%",
       "div": "33.0%",
       "lo52": 262.07,
@@ -30,26 +30,26 @@
       "target": "$392",
       "analysts": 55,
       "buys": 57,
-      "upside": 47.1,
+      "upside": 49.4,
       "rsi": 39.7,
       "ma20": 280.83,
       "ma50": 303.32,
       "signal": "VIGILAR ↑",
       "signal_reason": "RSI=39.7 proper a zona de compra; proper al mínim 52S; per sota MA20 i MA50",
-      "pnl_pct": -13.31,
-      "pnl_eur": -228.72,
-      "value_eur": 1489.33
+      "pnl_pct": -14.62,
+      "pnl_eur": -251.01,
+      "value_eur": 1465.92
     },
     {
       "tick": "AAPL",
       "name": "Apple Inc.",
       "qty": 5,
       "entrada": 248.795,
-      "price": 332.67,
+      "price": 327.68,
       "cur": "USD",
       "color": "8b95a8",
       "yf": "AAPL",
-      "pe": "31.5x",
+      "pe": "31.0x",
       "margin": "33.0%",
       "div": "32.0%",
       "lo52": 243.42,
@@ -58,26 +58,26 @@
       "target": "$350",
       "analysts": 38,
       "buys": 25,
-      "upside": 5.3,
+      "upside": 6.9,
       "rsi": 34.1,
       "ma20": 349.18,
       "ma50": 345.8,
       "signal": "VIGILAR ↑",
       "signal_reason": "RSI=34.1 proper a zona de compra; per sota MA20 i MA50",
-      "pnl_pct": 33.71,
-      "pnl_eur": 390.48,
-      "value_eur": 1548.74
+      "pnl_pct": 31.71,
+      "pnl_eur": 367.01,
+      "value_eur": 1524.52
     },
     {
       "tick": "MSFT",
       "name": "Microsoft Corp.",
       "qty": 6,
       "entrada": 388.335,
-      "price": 428.19,
+      "price": 422.28,
       "cur": "USD",
       "color": "a78bfa",
       "yf": "MSFT",
-      "pe": "17.7x",
+      "pe": "17.4x",
       "margin": "47.1%",
       "div": "92.0%",
       "lo52": 349.2,
@@ -86,26 +86,26 @@
       "target": "$637",
       "analysts": 54,
       "buys": 53,
-      "upside": 48.7,
+      "upside": 50.7,
       "rsi": 25.9,
       "ma20": 477.16,
       "ma50": 508.58,
       "signal": "COMPRAR",
       "signal_reason": "RSI=25.9 sobrevenut; per sota MA20 i MA50",
-      "pnl_pct": 10.26,
-      "pnl_eur": 222.65,
-      "value_eur": 2392.12
+      "pnl_pct": 8.74,
+      "pnl_eur": 189.51,
+      "value_eur": 2357.57
     },
     {
       "tick": "SAN",
       "name": "Banco Santander",
       "qty": 150,
       "entrada": 10.42,
-      "price": 10.27,
+      "price": 10.14,
       "cur": "EUR",
       "color": "00e5a0",
       "yf": "SAN.MC",
-      "pe": "8.2x",
+      "pe": "8.1x",
       "margin": "42.1%",
       "div": "247.0%",
       "lo52": 8.94,
@@ -114,63 +114,63 @@
       "target": "€14",
       "analysts": 21,
       "buys": 17,
-      "upside": 33.2,
-      "rsi": 45.5,
-      "ma20": 10.65,
-      "ma50": 11.06,
+      "upside": 34.9,
+      "rsi": 52.4,
+      "ma20": 10.57,
+      "ma50": 10.97,
       "signal": "VIGILAR ↓",
       "signal_reason": "per sota MA20 i MA50",
-      "pnl_pct": -1.44,
-      "pnl_eur": -22.5,
-      "value_eur": 1540.5
+      "pnl_pct": -2.69,
+      "pnl_eur": -42.0,
+      "value_eur": 1521.0
     }
   ],
   "alerts": [
     {
       "tick": "GOOGL",
       "priority": "ALTA",
-      "msg": "🟡 GOOGL — Alphabet Inc. | PROPER AL MÍNIM DE 52 SETMANES\nPreu: $266.59 | Mínim 52S: $262.07 (a 1.7% del mínim).\nZona de suport clau. Si el preu la trenca a la baixa, podria caure més.\nAcció suggerida: Revisa la tesi d'inversió. Si els fonamentals segueixen forts, pot ser una oportunitat. Si no, considera tallar pèrdues."
+      "msg": "🟡 GOOGL — Alphabet Inc. | PROPER AL MÍNIM DE 52 SETMANES\nPreu: $262.57 | Mínim 52S: $262.07 (a 0.2% del mínim).\nZona de suport clau. Si el preu la trenca a la baixa, podria caure més.\nAcció suggerida: Revisa la tesi d'inversió. Si els fonamentals segueixen forts, pot ser una oportunitat. Si no, considera tallar pèrdues."
     },
     {
       "tick": "MSFT",
       "priority": "ALTA",
-      "msg": "🟢 MSFT — Microsoft Corp. | OPORTUNITAT DE COMPRA\nRSI actual: 25.9 (per sota de 30 = sobrevenut tècnicament).\nPreu actual: $428.19 | MA20: $477.16 | MA50: $508.58\nRang 52S: $349.20 – $559.15\nConsens analistes: Strong Buy (54 analistes) | Upside: +48.7%\nAcció suggerida: Considera obrir o augmentar posició. RSI<30 sovint precedeix recuperació."
+      "msg": "🟢 MSFT — Microsoft Corp. | OPORTUNITAT DE COMPRA\nRSI actual: 25.9 (per sota de 30 = sobrevenut tècnicament).\nPreu actual: $422.28 | MA20: $477.16 | MA50: $508.58\nRang 52S: $349.20 – $559.15\nConsens analistes: Strong Buy (54 analistes) | Upside: +50.7%\nAcció suggerida: Considera obrir o augmentar posició. RSI<30 sovint precedeix recuperació."
     },
     {
       "tick": "GOOGL",
       "priority": "MITJA",
-      "msg": "📈 GOOGL — Alphabet Inc. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +47.1% respecte al preu actual.\nPreu actual: $266.59 | Rating consens: Strong Buy (55 analistes)\nRSI: 39.7 | MA20: $280.83 | MA50: $303.32\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 GOOGL — Alphabet Inc. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +49.4% respecte al preu actual.\nPreu actual: $262.57 | Rating consens: Strong Buy (55 analistes)\nRSI: 39.7 | MA20: $280.83 | MA50: $303.32\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     },
     {
       "tick": "MSFT",
       "priority": "MITJA",
-      "msg": "📈 MSFT — Microsoft Corp. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +48.7% respecte al preu actual.\nPreu actual: $428.19 | Rating consens: Strong Buy (54 analistes)\nRSI: 25.9 | MA20: $477.16 | MA50: $508.58\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 MSFT — Microsoft Corp. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +50.7% respecte al preu actual.\nPreu actual: $422.28 | Rating consens: Strong Buy (54 analistes)\nRSI: 25.9 | MA20: $477.16 | MA50: $508.58\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     },
     {
       "tick": "SAN",
       "priority": "MITJA",
-      "msg": "📈 SAN — Banco Santander | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +33.2% respecte al preu actual.\nPreu actual: €10.27 | Rating consens: Buy (21 analistes)\nRSI: 45.5 | MA20: €10.65 | MA50: €11.06\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 SAN — Banco Santander | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +34.9% respecte al preu actual.\nPreu actual: €10.14 | Rating consens: Buy (21 analistes)\nRSI: 52.4 | MA20: €10.57 | MA50: €10.97\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     }
   ],
   "news": [
     {
       "tick": "GOOGL",
-      "text": "Wall Street makes bold call on Anthropic stock after 46% rally",
-      "date": "15/12/2026"
+      "text": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+      "date": "16/12/2026"
     },
     {
       "tick": "GOOGL",
-      "text": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+      "text": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+      "date": "16/12/2026"
+    },
+    {
+      "tick": "AAPL",
+      "text": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
       "date": "15/12/2026"
     },
     {
       "tick": "AAPL",
-      "text": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
-      "date": "14/12/2026"
-    },
-    {
-      "tick": "AAPL",
-      "text": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+      "text": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
       "date": "15/12/2026"
     },
     {
@@ -180,40 +180,40 @@
     },
     {
       "tick": "MSFT",
-      "text": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-      "date": "14/12/2026"
+      "text": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+      "date": "16/12/2026"
     },
     {
       "tick": "SAN",
-      "text": "Banco Santander (SAN): Acquisitions of TSB and Webster Financial Strengthen U.S. and UK Scale",
-      "date": "11/12/2026"
+      "text": "Banco Santander (BME:SAN) Stock Trades At A Discount To Fair Value",
+      "date": "16/12/2026"
     },
     {
       "tick": "SAN",
-      "text": "Higher Bond Yields Are Testing Royal Bank Of Canada Stock And Global Banks",
-      "date": "05/12/2026"
+      "text": "Banco Santander Shareholders Back €1.7 Billion Brazil Buyout Plan",
+      "date": "15/12/2026"
     }
   ],
   "earnings": [
     {
       "tick": "MSFT",
       "date": "27/01/2027",
-      "days": 43
+      "days": 42
     },
     {
       "tick": "AAPL",
       "date": "28/01/2027",
-      "days": 44
+      "days": 43
     },
     {
       "tick": "GOOGL",
       "date": "03/02/2027",
-      "days": 50
+      "days": 49
     },
     {
       "tick": "SAN",
       "date": "03/02/2027",
-      "days": 50
+      "days": 49
     }
   ]
 }
