@@ -1,15 +1,15 @@
 {
-  "generated": "22/12/2026",
-  "lastUpdate": "22/12/2026",
-  "eurusd": 1.071,
+  "generated": "23/12/2026",
+  "lastUpdate": "23/12/2026",
+  "eurusd": 1.067,
   "portfolio_summary": {
-    "total_value_eur": 7630.57,
+    "total_value_eur": 7627.07,
     "total_capital": 6500.0,
-    "total_pnl_eur": 1130.57,
-    "total_pnl_pct": 17.39,
+    "total_pnl_eur": 1127.07,
+    "total_pnl_pct": 17.34,
     "cash": 237.91,
-    "sp500_ytd": 6.62,
-    "ibex_ytd": 10.32
+    "sp500_ytd": 6.81,
+    "ibex_ytd": 11.71
   },
   "holdings": [
     {
@@ -17,11 +17,11 @@
       "name": "Alphabet Inc.",
       "qty": 6,
       "entrada": 307.53,
-      "price": 288.88,
+      "price": 288.39,
       "cur": "USD",
       "color": "4da6ff",
       "yf": "GOOGL",
-      "pe": "18.8x",
+      "pe": "18.7x",
       "margin": "33.3%",
       "div": "31.0%",
       "lo52": 259.0,
@@ -30,26 +30,26 @@
       "target": "$392",
       "analysts": 56,
       "buys": 57,
-      "upside": 35.6,
-      "rsi": 48.0,
-      "ma20": 281.08,
-      "ma50": 294.81,
+      "upside": 35.8,
+      "rsi": 47.5,
+      "ma20": 281.04,
+      "ma50": 294.79,
       "signal": "VIGILAR ↑",
-      "signal_reason": "upside analistes +35.6%",
-      "pnl_pct": -6.06,
-      "pnl_eur": -104.48,
-      "value_eur": 1618.38
+      "signal_reason": "upside analistes +35.8%",
+      "pnl_pct": -6.22,
+      "pnl_eur": -107.63,
+      "value_eur": 1621.69
     },
     {
       "tick": "AAPL",
       "name": "Apple Inc.",
       "qty": 5,
       "entrada": 248.795,
-      "price": 343.82,
+      "price": 341.42,
       "cur": "USD",
       "color": "8b95a8",
       "yf": "AAPL",
-      "pe": "32.5x",
+      "pe": "32.3x",
       "margin": "33.0%",
       "div": "33.0%",
       "lo52": 243.42,
@@ -58,115 +58,115 @@
       "target": "$350",
       "analysts": 38,
       "buys": 25,
-      "upside": 1.9,
-      "rsi": 43.8,
-      "ma20": 344.61,
-      "ma50": 345.54,
+      "upside": 2.6,
+      "rsi": 41.7,
+      "ma20": 344.49,
+      "ma50": 345.5,
       "signal": "VIGILAR ↓",
       "signal_reason": "per sota MA20 i MA50",
-      "pnl_pct": 38.19,
-      "pnl_eur": 443.63,
-      "value_eur": 1605.14
+      "pnl_pct": 37.23,
+      "pnl_eur": 434.04,
+      "value_eur": 1599.91
     },
     {
       "tick": "MSFT",
       "name": "Microsoft Corp.",
       "qty": 6,
       "entrada": 388.335,
-      "price": 461.45,
+      "price": 455.71,
       "cur": "USD",
       "color": "a78bfa",
       "yf": "MSFT",
-      "pe": "19.0x",
+      "pe": "18.8x",
       "margin": "47.1%",
       "div": "89.0%",
       "lo52": 349.2,
       "hi52": 559.15,
       "rating": "Strong Buy",
-      "target": "$634",
+      "target": "$635",
       "analysts": 54,
       "buys": 53,
-      "upside": 37.4,
-      "rsi": 44.9,
-      "ma20": 459.72,
-      "ma50": 498.16,
-      "signal": "VIGILAR ↑",
-      "signal_reason": "upside analistes +37.4%",
-      "pnl_pct": 18.83,
-      "pnl_eur": 409.61,
-      "value_eur": 2585.15
+      "upside": 39.4,
+      "rsi": 42.9,
+      "ma20": 459.43,
+      "ma50": 498.05,
+      "signal": "VIGILAR ↓",
+      "signal_reason": "per sota MA20 i MA50",
+      "pnl_pct": 17.35,
+      "pnl_eur": 378.87,
+      "value_eur": 2562.57
     },
     {
       "tick": "SAN",
       "name": "Banco Santander",
       "qty": 150,
       "entrada": 10.42,
-      "price": 10.56,
+      "price": 10.7,
       "cur": "EUR",
       "color": "00e5a0",
       "yf": "SAN.MC",
-      "pe": "8.5x",
+      "pe": "8.6x",
       "margin": "42.1%",
-      "div": "248.0%",
+      "div": "241.0%",
       "lo52": 8.94,
       "hi52": 13.12,
       "rating": "Buy",
       "target": "€14",
       "analysts": 21,
       "buys": 17,
-      "upside": 29.3,
-      "rsi": 38.3,
-      "ma20": 10.52,
-      "ma50": 10.8,
+      "upside": 27.6,
+      "rsi": 46.2,
+      "ma20": 10.55,
+      "ma50": 10.78,
       "signal": "VIGILAR ↑",
-      "signal_reason": "RSI=38.3 proper a zona de compra",
-      "pnl_pct": 1.34,
-      "pnl_eur": 21.0,
-      "value_eur": 1584.0
+      "signal_reason": "upside analistes +27.6%",
+      "pnl_pct": 2.69,
+      "pnl_eur": 42.0,
+      "value_eur": 1605.0
     }
   ],
   "alerts": [
     {
       "tick": "GOOGL",
       "priority": "MITJA",
-      "msg": "📈 GOOGL — Alphabet Inc. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +35.6% respecte al preu actual.\nPreu actual: $288.88 | Rating consens: Strong Buy (56 analistes)\nRSI: 48.0 | MA20: $281.08 | MA50: $294.81\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 GOOGL — Alphabet Inc. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +35.8% respecte al preu actual.\nPreu actual: $288.39 | Rating consens: Strong Buy (56 analistes)\nRSI: 47.5 | MA20: $281.04 | MA50: $294.79\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     },
     {
       "tick": "MSFT",
       "priority": "MITJA",
-      "msg": "📈 MSFT — Microsoft Corp. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +37.4% respecte al preu actual.\nPreu actual: $461.45 | Rating consens: Strong Buy (54 analistes)\nRSI: 44.9 | MA20: $459.72 | MA50: $498.16\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 MSFT — Microsoft Corp. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +39.4% respecte al preu actual.\nPreu actual: $455.71 | Rating consens: Strong Buy (54 analistes)\nRSI: 42.9 | MA20: $459.43 | MA50: $498.05\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     }
   ],
   "news": [
     {
       "tick": "GOOGL",
-      "text": "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang interview takeaways",
-      "date": "22/12/2026"
+      "text": "MoonPay Launches Stablecoin Visa Card For Businesses",
+      "date": "23/12/2026"
     },
     {
       "tick": "GOOGL",
-      "text": "The 3 things pushing Alphabet stock higher",
-      "date": "22/12/2026"
+      "text": "IonQ Stock's Real Risk Is New Shares, Not Cash",
+      "date": "23/12/2026"
     },
     {
       "tick": "AAPL",
-      "text": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
-      "date": "22/12/2026"
+      "text": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
+      "date": "23/12/2026"
     },
     {
       "tick": "AAPL",
-      "text": "VYMI's Real Bet: 43% In Finance",
-      "date": "22/12/2026"
+      "text": "MoonPay Launches Stablecoin Visa Card For Businesses",
+      "date": "23/12/2026"
     },
     {
       "tick": "MSFT",
-      "text": "Big Tech's AI spending kept growing this year: Chart",
-      "date": "22/12/2026"
+      "text": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?",
+      "date": "23/12/2026"
     },
     {
       "tick": "MSFT",
-      "text": "Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?",
-      "date": "22/12/2026"
+      "text": "Which Magnificent 7 stock offers the most upside for 2027?",
+      "date": "23/12/2026"
     },
     {
       "tick": "SAN",
@@ -183,22 +183,22 @@
     {
       "tick": "MSFT",
       "date": "27/01/2027",
-      "days": 36
+      "days": 35
     },
     {
       "tick": "AAPL",
       "date": "28/01/2027",
-      "days": 37
+      "days": 36
     },
     {
       "tick": "GOOGL",
       "date": "03/02/2027",
-      "days": 43
+      "days": 42
     },
     {
       "tick": "SAN",
       "date": "03/02/2027",
-      "days": 43
+      "days": 42
     }
   ]
 }
