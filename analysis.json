@@ -1,15 +1,15 @@
 {
-  "generated": "31/12/2026",
-  "lastUpdate": "31/12/2026",
-  "eurusd": 1.0567,
+  "generated": "01/01/2027",
+  "lastUpdate": "01/01/2027",
+  "eurusd": 1.0552,
   "portfolio_summary": {
-    "total_value_eur": 7631.17,
+    "total_value_eur": 7652.87,
     "total_capital": 6500.0,
-    "total_pnl_eur": 1131.17,
-    "total_pnl_pct": 17.4,
+    "total_pnl_eur": 1152.87,
+    "total_pnl_pct": 17.74,
     "cash": 237.91,
-    "sp500_ytd": 5.88,
-    "ibex_ytd": 11.6
+    "sp500_ytd": 0.0,
+    "ibex_ytd": 0.0
   },
   "holdings": [
     {
@@ -17,11 +17,11 @@
       "name": "Alphabet Inc.",
       "qty": 6,
       "entrada": 307.53,
-      "price": 279.42,
+      "price": 281.25,
       "cur": "USD",
       "color": "4da6ff",
       "yf": "GOOGL",
-      "pe": "18.1x",
+      "pe": "18.2x",
       "margin": "33.3%",
       "div": "31.0%",
       "lo52": 259.0,
@@ -29,23 +29,23 @@
       "rating": "Strong Buy",
       "target": "$393",
       "analysts": 56,
-      "buys": 57,
-      "upside": 40.8,
-      "rsi": 56.8,
-      "ma20": 281.48,
-      "ma50": 287.74,
+      "buys": 54,
+      "upside": 39.9,
+      "rsi": 58.8,
+      "ma20": 281.57,
+      "ma50": 287.77,
       "signal": "VIGILAR ↓",
       "signal_reason": "per sota MA20 i MA50",
-      "pnl_pct": -9.14,
-      "pnl_eur": -159.61,
-      "value_eur": 1586.56
+      "pnl_pct": -8.55,
+      "pnl_eur": -149.43,
+      "value_eur": 1599.22
     },
     {
       "tick": "AAPL",
       "name": "Apple Inc.",
       "qty": 5,
       "entrada": 248.795,
-      "price": 337.59,
+      "price": 337.33,
       "cur": "USD",
       "color": "8b95a8",
       "yf": "AAPL",
@@ -57,44 +57,44 @@
       "rating": "Buy",
       "target": "$350",
       "analysts": 38,
-      "buys": 25,
-      "upside": 3.8,
-      "rsi": 45.5,
-      "ma20": 340.92,
+      "buys": 24,
+      "upside": 3.9,
+      "rsi": 45.3,
+      "ma20": 340.91,
       "ma50": 345.54,
       "signal": "VIGILAR ↓",
       "signal_reason": "per sota MA20 i MA50",
-      "pnl_pct": 35.69,
-      "pnl_eur": 420.15,
-      "value_eur": 1597.38
+      "pnl_pct": 35.59,
+      "pnl_eur": 419.52,
+      "value_eur": 1598.42
     },
     {
       "tick": "MSFT",
       "name": "Microsoft Corp.",
       "qty": 6,
       "entrada": 388.335,
-      "price": 456.55,
+      "price": 457.31,
       "cur": "USD",
       "color": "a78bfa",
       "yf": "MSFT",
-      "pe": "18.8x",
+      "pe": "18.9x",
       "margin": "47.1%",
-      "div": "85.0%",
+      "div": "86.0%",
       "lo52": 349.2,
       "hi52": 559.15,
       "rating": "Strong Buy",
       "target": "$635",
       "analysts": 54,
       "buys": 53,
-      "upside": 39.2,
-      "rsi": 60.0,
-      "ma20": 452.24,
-      "ma50": 489.44,
-      "signal": "VIGILAR ↑",
-      "signal_reason": "upside analistes +39.2%",
-      "pnl_pct": 17.57,
-      "pnl_eur": 387.33,
-      "value_eur": 2592.32
+      "upside": 38.9,
+      "rsi": 60.7,
+      "ma20": 452.28,
+      "ma50": 489.45,
+      "signal": "VIGILAR ↓",
+      "signal_reason": "RSI=60.7 proper a zona de venda",
+      "pnl_pct": 17.76,
+      "pnl_eur": 392.2,
+      "value_eur": 2600.32
     },
     {
       "tick": "SAN",
@@ -107,13 +107,13 @@
       "yf": "SAN.MC",
       "pe": "8.7x",
       "margin": "42.1%",
-      "div": "235.0%",
+      "div": "236.0%",
       "lo52": 8.94,
       "hi52": 13.12,
       "rating": "—",
       "target": "€14",
       "analysts": 21,
-      "buys": 17,
+      "buys": 16,
       "upside": 26.6,
       "rsi": 57.8,
       "ma20": 10.53,
@@ -129,44 +129,44 @@
     {
       "tick": "GOOGL",
       "priority": "MITJA",
-      "msg": "📈 GOOGL — Alphabet Inc. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +40.8% respecte al preu actual.\nPreu actual: $279.42 | Rating consens: Strong Buy (56 analistes)\nRSI: 56.8 | MA20: $281.48 | MA50: $287.74\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 GOOGL — Alphabet Inc. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +39.9% respecte al preu actual.\nPreu actual: $281.25 | Rating consens: Strong Buy (56 analistes)\nRSI: 58.8 | MA20: $281.57 | MA50: $287.77\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     },
     {
       "tick": "MSFT",
       "priority": "MITJA",
-      "msg": "📈 MSFT — Microsoft Corp. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +39.2% respecte al preu actual.\nPreu actual: $456.55 | Rating consens: Strong Buy (54 analistes)\nRSI: 60.0 | MA20: $452.24 | MA50: $489.44\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
+      "msg": "📈 MSFT — Microsoft Corp. | UPSIDE ELEVAT SEGONS ANALISTES\nObjectiu de preu consens: upside del +38.9% respecte al preu actual.\nPreu actual: $457.31 | Rating consens: Strong Buy (54 analistes)\nRSI: 60.7 | MA20: $452.28 | MA50: $489.45\nAcció suggerida: Considera augmentar posició si el RSI no és sobrecomprat i els fonamentals ho suporten."
     }
   ],
   "news": [
     {
       "tick": "GOOGL",
-      "text": "A hacker stole Gemini AI code from Google. What comes next?",
-      "date": "31/12/2026"
+      "text": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+      "date": "01/01/2027"
     },
     {
       "tick": "GOOGL",
-      "text": "Why Google's Gemini 4 security breach matters",
-      "date": "31/12/2026"
+      "text": "Why SentinelOne Stock Jumped This Week",
+      "date": "01/01/2027"
     },
     {
       "tick": "AAPL",
-      "text": "What Apple needs to do — and not just say — about AI in 2027",
-      "date": "31/12/2026"
+      "text": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+      "date": "01/01/2027"
     },
     {
       "tick": "AAPL",
-      "text": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
-      "date": "31/12/2026"
+      "text": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+      "date": "01/01/2027"
     },
     {
       "tick": "MSFT",
-      "text": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-      "date": "31/12/2026"
+      "text": "$6K/month teaching Microsoft Excel",
+      "date": "01/01/2027"
     },
     {
       "tick": "MSFT",
-      "text": "Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows",
-      "date": "31/12/2026"
+      "text": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
+      "date": "01/01/2027"
     },
     {
       "tick": "SAN",
@@ -183,22 +183,22 @@
     {
       "tick": "MSFT",
       "date": "27/01/2027",
-      "days": 27
+      "days": 26
     },
     {
       "tick": "AAPL",
       "date": "28/01/2027",
-      "days": 28
+      "days": 27
     },
     {
       "tick": "GOOGL",
       "date": "03/02/2027",
-      "days": 34
+      "days": 33
     },
     {
       "tick": "SAN",
       "date": "03/02/2027",
-      "days": 34
+      "days": 33
     }
   ]
 }
